@@ -31,8 +31,8 @@ The algorithm evolves house blueprints (DNA) using simulated natural selection t
 1. Clone the repository:
 
 ```bash
-git clone <your-repository-url>
-cd House_Generatot_v1
+git clone <https://github.com/writiger/GeneCraft>
+cd GeneCraft
 ```
 
 2. Create and activate a virtual environment:

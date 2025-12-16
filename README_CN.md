@@ -29,10 +29,11 @@
 ## 安装与部署
 
 1.  **克隆项目**:
-    ```bash
-    git clone <your-repository-url>
-    cd House_Generatot_v1
-    ```
+
+```bash
+git clone <https://github.com/writiger/GeneCraft>
+cd GeneCraft
+```
 
 2.  **创建并激活虚拟环境**:
     ```bash
@@ -129,7 +130,7 @@ python run_evolution.py
 │   └── mc_builder.py     # 将体素模型建造到Minecraft中
 │
 └── tools/
-    ├── show.py           # **工具**: 在MC中显示一个DNA设计
+    ├── show.py           # 工具: 在MC中显示一个DNA设计
     └── clear.py          # 工具: 清理MC中的建筑区域
 ```
 
